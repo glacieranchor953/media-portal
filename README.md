@@ -27,6 +27,8 @@ Q/R在出剑动作结束后可用，突进可取消当前出剑；技能不消�
 ## 配置说明
 当前2.5D可编辑源文件为outputs/ashen-vigil-2d.html，修改后运行默认build同步试玩入口。SWORD、HERO_SKILLS、COMBAT_EFFECTS定义攻击、技能与表现参数。src/中的模块属于保留的3D试验。开发预览可用PREVIEW_HOST和PREVIEW_PORT，见[配置](docs/CONFIGURATION.md)。
 
+Vercel部署使用根目录`vercel.json`：运行现有构建、发布`outputs`，网站首页映射到当前试玩。部署不需要环境变量，也不安装仅供测试和3D试验使用的依赖，步骤见[SETUP](docs/SETUP.md)。
+
 ## 项目结构
 - outputs/ashen-vigil.html：当前默认试玩。
 - outputs/ashen-vigil-2d.html：当前2.5D源文件；默认build后与入口字节一致，不再是未改动的回退快照。
@@ -35,6 +37,7 @@ Q/R在出剑动作结束后可用，突进可取消当前出剑；技能不消�
 - tests/outputs、tests/helpers、work/verify-game.cjs：默认试玩检查。
 - tests/browser/knight.test.mjs：当前2.5D真实浏览器验证；src、tests/core、tests/services、tests/utils及其他browser检查属于保留的3D试验。
 - docs：需求、设计、测试、变更记录和版本规划。
+- vercel.json：静态部署的构建、输出目录与首页路由；.vercel/保存本机关联信息并忽略提交。
 
 ## 安装与开发
 代码仓库：[glacieranchor953/media-portal](https://github.com/glacieranchor953/media-portal)。从其他电脑获取项目的步骤见[SETUP](docs/SETUP.md)。

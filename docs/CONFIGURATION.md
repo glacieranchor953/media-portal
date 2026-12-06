@@ -1,5 +1,19 @@
 # 配置说明
 
+## Vercel部署配置（2026-12-06）
+
+根目录`vercel.json`是静态部署配置的来源，不需要新增环境变量：
+
+| 配置 | 值与原因 |
+| --- | --- |
+| framework | null；按普通静态项目部署 |
+| installCommand | 空字符串；默认2.5D构建只使用Node内置模块，跳过依赖安装 |
+| buildCommand | node scripts/build.mjs；复用既有构建，同步当前试玩入口 |
+| outputDirectory | outputs；仅将试玩产物作为静态网站发布 |
+| rewrites | /映射到/ashen-vigil.html，让域名首页直接打开游戏 |
+
+本机`.vercel/`保存Vercel项目与账号范围的关联信息，已加入`.gitignore`。GitHub生产分支使用`main`；关联仓库后由Vercel处理后续部署。开发预览的`PREVIEW_HOST`与`PREVIEW_PORT`仅用于本机，部署无需填写。
+
 ## 当前配置：KNIGHT-001（2026-12-05）
 
 当前2.5D玩法参数在`outputs/ashen-vigil-2d.html`的命名常量中，`node scripts/build.mjs`复制到默认试玩入口；不要只修改生成入口。后文3D与旧参数属于历史，冲突时以本节和当前源文件为准。本轮没有新增环境变量或依赖。

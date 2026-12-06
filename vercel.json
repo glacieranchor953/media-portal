@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "node scripts/build.mjs",
+  "outputDirectory": "outputs",
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/ashen-vigil.html"
+    }
+  ]
+}

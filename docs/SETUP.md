@@ -11,6 +11,14 @@ cd media-portal
 
 本机工作目录为`D:\yl`。仓库包含源码、文档、测试、试玩文件及验证记录；`node_modules`、`.env.local`和浏览器个人资料按`.gitignore`排除。直接试玩无需安装依赖，开发与验证步骤见下文。
 
+## 部署到Vercel
+
+在Vercel中导入`glacieranchor953/media-portal`，项目根目录选择仓库根目录，生产分支选择`main`。根目录`vercel.json`已声明静态项目、`node scripts/build.mjs`构建、`outputs`输出目录和首页路由；无需环境变量，也无需安装项目依赖。
+
+使用官方Vercel CLI时，在项目目录执行`vercel login`完成账号授权，再执行`vercel link`关联项目、`vercel git connect`关联GitHub仓库、`vercel --prod`发布生产版本。本次使用的独立工具版本为68.6.0，不加入项目依赖；本机关联信息保存在忽略提交的`.vercel/`。
+
+发布后检查生产域名首页与`/ashen-vigil.html`均能打开当前游戏，再验证开始游戏、攻击和技能。GitHub集成完成后，推送`main`触发生产部署，其他分支用于预览。详细构建参数见[配置说明](CONFIGURATION.md)。
+
 ## 当前运行：KNIGHT-001（2026-12-05）
 
 项目现位于`D:\yl`。直接用Edge或Chrome打开`outputs/ashen-vigil.html`即可离线试玩；当前使用Canvas 2D，不需要WebGL或下载依赖。点击开始激活音频和鼠标，点击左键或J出剑、Q/R技能、空格突进；鼠标锁定失败可用左右方向键转向。
