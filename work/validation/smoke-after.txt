@@ -1,0 +1,1 @@
+PASS: render, movement, gem pickup/equip/remove, melee kill/XP drops, level choices, pause, victory, defeat, restart.

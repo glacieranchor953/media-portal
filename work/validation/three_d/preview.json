@@ -1,0 +1,38 @@
+{
+  "diagnostics": {
+    "engine": "Babylon.js",
+    "webgl": 2,
+    "meshes": 197,
+    "fps": 54,
+    "drawCalls": 83,
+    "frames": 92,
+    "surfaceTextureLevels": [
+      {
+        "name": "ash-limestone",
+        "albedo": 1,
+        "bump": 0.04
+      },
+      {
+        "name": "aged-flagstone",
+        "albedo": 1,
+        "bump": 0.04
+      }
+    ],
+    "mode": "play",
+    "time": 0.44999999999999996,
+    "enemies": 8,
+    "player": {
+      "x": 0,
+      "z": 11,
+      "hp": 100
+    },
+    "kills": 0,
+    "gems": 1,
+    "slots": [
+      null,
+      null,
+      null
+    ]
+  },
+  "errors": []
+}

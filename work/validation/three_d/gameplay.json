@@ -1,0 +1,82 @@
+{
+  "results": [
+    "Offline startup with real WebGL 2",
+    "WASD movement updates the 3D camera position",
+    "Gem pickup, equip, remove and re-equip",
+    "Inventory pause excludes elapsed time, resume restores play",
+    "Combat kills and experience produce upgrade choices",
+    "Defeat and restart clear prior combat progress"
+  ],
+  "finalRun": {
+    "engine": "Babylon.js",
+    "webgl": 2,
+    "meshes": 266,
+    "fps": 60,
+    "drawCalls": 79,
+    "frames": 1166,
+    "surfaceTextureLevels": [
+      {
+        "name": "ash-limestone",
+        "albedo": 1,
+        "bump": 0.04
+      },
+      {
+        "name": "aged-flagstone",
+        "albedo": 1,
+        "bump": 0.04
+      }
+    ],
+    "mode": "end",
+    "time": 18.200000000000248,
+    "enemies": 14,
+    "player": {
+      "x": 7.409113134841485e-17,
+      "z": 10.395000000000003,
+      "hp": 0
+    },
+    "kills": 5,
+    "gems": 1,
+    "slots": [
+      "fire",
+      null,
+      null
+    ]
+  },
+  "restarted": {
+    "engine": "Babylon.js",
+    "webgl": 2,
+    "meshes": 104,
+    "fps": 60,
+    "drawCalls": 79,
+    "frames": 1178,
+    "surfaceTextureLevels": [
+      {
+        "name": "ash-limestone",
+        "albedo": 1,
+        "bump": 0.04
+      },
+      {
+        "name": "aged-flagstone",
+        "albedo": 1,
+        "bump": 0.04
+      }
+    ],
+    "mode": "play",
+    "time": 0,
+    "enemies": 7,
+    "player": {
+      "x": 0,
+      "z": 11,
+      "hp": 100
+    },
+    "kills": 0,
+    "gems": 0,
+    "slots": [
+      null,
+      null,
+      null
+    ]
+  },
+  "errors": [],
+  "externalRequests": []
+}

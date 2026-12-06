@@ -1,0 +1,386 @@
+✖ testKeepPlayerUnhurtWhenBurnKillsTouchingEnemy (20.0549ms)
+✔ testSkipActionWhenEnemyWasAlreadyDead (15.7384ms)
+✖ testPreserveBurnDamageWhenFireGemIsRemoved (15.5974ms)
+✖ testPreserveStackedBurnDamageWhenEquipmentChanges (16.3992ms)
+✖ testStopBurnDamageWhenThreeSecondEffectExpires (18.0631ms)
+✖ testRefreshBurnSnapshotWhenNewHitUsesDifferentEquipment (19.0078ms)
+✔ testRespectEnemyLimitWhenWaveStartsWith0Enemies (15.1216ms)
+✖ testRespectEnemyLimitWhenWaveStartsWith99Enemies (15.9127ms)
+✔ testRespectEnemyLimitWhenWaveStartsWith100Enemies (14.4975ms)
+✖ testRejectExtraSpawnWhenEnemyLimitIsAlreadyReached (14.8308ms)
+✖ testAdvanceOneSecondWhenRenderingAt10FramesPerSecond (31.4527ms)
+✖ testAdvanceOneSecondWhenRenderingAt30FramesPerSecond (41.2078ms)
+✖ testAdvanceOneSecondWhenRenderingAt60FramesPerSecond (54.7716ms)
+✖ testAdvanceOneSecondWhenRenderingAt144FramesPerSecond (104.3327ms)
+✖ testKeepRunClockMovingWhenHitFeedbackFreezesActions (26.162ms)
+✖ testExcludePausedTimeWhenBattleResumes (21.0997ms)
+✖ testLimitCatchUpWhenWindowStallsForOneMinute (17.1402ms)
+✖ testFinishRunWhenDeadlineFallsDuringHitFeedback (16.643ms)
+✖ testShortenSwingAnimationWhenAttackIntervalBecomesFaster (14.9907ms)
+✔ testKeepOriginalSwingDurationWhenAttackIntervalIsSlower (13.0192ms)
+✖ testResetTimingAndEffectsWhenNewRunStarts (16.8472ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 4
+ℹ fail 17
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 622.9064
+
+✖ failing tests:
+
+test at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:7:1
+✖ testKeepPlayerUnhurtWhenBurnKillsTouchingEnemy (20.0549ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  92 !== 100
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:14:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 92,
+    expected: 100,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:26:1
+✖ testPreserveBurnDamageWhenFireGemIsRemoved (15.5974ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  0 !== 8
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:32:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 8,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:35:1
+✖ testPreserveStackedBurnDamageWhenEquipmentChanges (16.3992ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  8 !== 16
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:42:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 8,
+    expected: 16,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:45:1
+✖ testStopBurnDamageWhenThreeSecondEffectExpires (18.0631ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  0 !== 24
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:51:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 24,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:57:1
+✖ testRefreshBurnSnapshotWhenNewHitUsesDifferentEquipment (19.0078ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  0 !== 8
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:65:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 8,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:69:3
+✖ testRespectEnemyLimitWhenWaveStartsWith99Enemies (15.9127ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  102 !== 100
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:75:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 102,
+    expected: 100,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:79:1
+✖ testRejectExtraSpawnWhenEnemyLimitIsAlreadyReached (14.8308ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  101 !== 100
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:83:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 101,
+    expected: 100,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:87:3
+✖ testAdvanceOneSecondWhenRenderingAt10FramesPerSecond (31.4527ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(Math.abs(run('t') - 1) < CLOCK_TOLERANCE)
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:91:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:87:3
+✖ testAdvanceOneSecondWhenRenderingAt30FramesPerSecond (41.2078ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(Math.abs(run('t') - 1) < CLOCK_TOLERANCE)
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:91:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:87:3
+✖ testAdvanceOneSecondWhenRenderingAt60FramesPerSecond (54.7716ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(Math.abs(run('t') - 1) < CLOCK_TOLERANCE)
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:91:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:87:3
+✖ testAdvanceOneSecondWhenRenderingAt144FramesPerSecond (104.3327ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(Math.abs(run('t') - 1) < CLOCK_TOLERANCE)
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:91:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:95:1
+✖ testKeepRunClockMovingWhenHitFeedbackFreezesActions (26.162ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(Math.abs(run('t') - 1) < CLOCK_TOLERANCE)
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:99:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:102:1
+✖ testExcludePausedTimeWhenBattleResumes (21.0997ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(Math.abs(run('t') - pausedTime - 0.1) < CLOCK_TOLERANCE)
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:108:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:111:1
+✖ testLimitCatchUpWhenWindowStallsForOneMinute (17.1402ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(Math.abs(run('t') - 0.25) < CLOCK_TOLERANCE)
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:115:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:118:1
+✖ testFinishRunWhenDeadlineFallsDuringHitFeedback (16.643ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  'play' !== 'end'
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:122:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'play',
+    expected: 'end',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:126:1
+✖ testShortenSwingAnimationWhenAttackIntervalBecomesFaster (14.9907ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(run('attack') <= run('player.rate'))
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:130:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:141:1
+✖ testResetTimingAndEffectsWhenNewRunStarts (16.8472ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  0.04 !== 0
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:147:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0.04,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

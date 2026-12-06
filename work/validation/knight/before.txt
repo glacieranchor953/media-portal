@@ -1,0 +1,438 @@
+✔ testKeepPlayerUnhurtWhenBurnKillsTouchingEnemy (18.1777ms)
+✔ testSkipActionWhenEnemyWasAlreadyDead (15.193ms)
+✔ testPreserveBurnDamageWhenFireGemIsRemoved (14.3172ms)
+✔ testPreserveStackedBurnDamageWhenEquipmentChanges (15.225ms)
+✔ testStopBurnDamageWhenThreeSecondEffectExpires (16.8483ms)
+✔ testRefreshBurnSnapshotWhenNewHitUsesDifferentEquipment (16.09ms)
+✔ testRespectEnemyLimitWhenWaveStartsWith0Enemies (17.5286ms)
+✔ testRespectEnemyLimitWhenWaveStartsWith99Enemies (16.5734ms)
+✔ testRespectEnemyLimitWhenWaveStartsWith100Enemies (15.9996ms)
+✔ testRejectExtraSpawnWhenEnemyLimitIsAlreadyReached (16.5067ms)
+✔ testAdvanceOneSecondWhenRenderingAt10FramesPerSecond (27.3389ms)
+✔ testAdvanceOneSecondWhenRenderingAt30FramesPerSecond (37.7028ms)
+✔ testAdvanceOneSecondWhenRenderingAt60FramesPerSecond (54.9265ms)
+✔ testAdvanceOneSecondWhenRenderingAt144FramesPerSecond (103.4561ms)
+✔ testKeepRunClockMovingWhenHitFeedbackFreezesActions (25.2196ms)
+✔ testExcludePausedTimeWhenBattleResumes (19.4662ms)
+✔ testLimitCatchUpWhenWindowStallsForOneMinute (15.1302ms)
+✔ testFinishRunWhenDeadlineFallsDuringHitFeedback (16.0085ms)
+✔ testShortenSwingAnimationWhenAttackIntervalBecomesFaster (12.9925ms)
+✔ testKeepOriginalSwingDurationWhenAttackIntervalIsSlower (13.9597ms)
+✔ testResetTimingAndEffectsWhenNewRunStarts (18.6067ms)
+✖ testKeepEnemyUnhurtWhenSwordIsStillWindingUp (14.2777ms)
+✖ testDamageEnemyOnceWhenBladeReachesContact (13.0142ms)
+✖ testKeepSwordMissQuietWhenEnemyIsOutsideFacingCone (13.1088ms)
+✖ testKeepEnemyUnhurtWhenWallBlocksSword (13.1923ms)
+✖ testPreserveCommittedDirectionWhenCameraTurnsDuringSwordAttack (13.2251ms)
+✖ testRejectSwordAttackWhenPlayerIsDead (14.0809ms)
+✖ testSwingOnlyOnceWhenMouseButtonRemainsHeld (13.0893ms)
+✖ testStartBufferedSwordAttackWhenRecoveryEnds (13.0734ms)
+✖ testDamageLaneTargetsWhenCleaveFinishesWindup (12.7739ms)
+✖ testMissSideTargetWhenCleaveTravelsAlongFacingLane (13.0311ms)
+✖ testKeepCleaveFromHittingThroughWalls (15.0518ms)
+✖ testDamageAndStunSurroundingEnemiesWhenStormDetonates (16.7888ms)
+✖ testKeepDistantEnemyUnhurtWhenStormDetonates (14.1339ms)
+✖ testKeepStormFromHittingThroughWalls (13.7763ms)
+✖ testRejectSkillWhenCooldownHasNotExpired (12.6649ms)
+✖ testRejectSkillWhenBattleIsPaused (14.1925ms)
+✖ testDashForwardWhenNoMovementDirectionIsHeld (15.2223ms)
+✖ testStopDashWhenWallBlocksItsPath (12.9924ms)
+✖ testDashSidewaysWhenStrafeInputIsHeld (14.0303ms)
+✖ testPreventContactDamageWhenPlayerIsDashing (13.0462ms)
+✖ testClearHeroStateWhenNewRunStarts (13.8142ms)
+ℹ tests 42
+ℹ suites 0
+ℹ pass 21
+ℹ fail 21
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 903.0948
+
+✖ failing tests:
+
+test at tests\outputs\ashen-vigil.test.cjs:157:1
+✖ testKeepEnemyUnhurtWhenSwordIsStillWindingUp (14.2777ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  470 !== 500
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:161:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 470,
+    expected: 500,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\outputs\ashen-vigil.test.cjs:166:1
+✖ testDamageEnemyOnceWhenBladeReachesContact (13.0142ms)
+  evalmachine.<anonymous>:1
+  enemies=[createEnemy()]; swing(); updateSword(0.27);
+                                    ^
+  
+  ReferenceError: updateSword is not defined
+      at evalmachine.<anonymous>:1:35
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:169:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at tests\outputs\ashen-vigil.test.cjs:178:1
+✖ testKeepSwordMissQuietWhenEnemyIsOutsideFacingCone (13.1088ms)
+  evalmachine.<anonymous>:1
+  enemies=[createEnemy({x:player.x+1,y:player.y})]; swing(); updateSword(1);
+                                                             ^
+  
+  ReferenceError: updateSword is not defined
+      at evalmachine.<anonymous>:1:60
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:181:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at tests\outputs\ashen-vigil.test.cjs:186:1
+✖ testKeepEnemyUnhurtWhenWallBlocksSword (13.1923ms)
+  evalmachine.<anonymous>:1
+  map[19][20]=1; enemies=[createEnemy({y:18.5})]; swing(); updateSword(1);
+                                                           ^
+  
+  ReferenceError: updateSword is not defined
+      at evalmachine.<anonymous>:1:58
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:189:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at tests\outputs\ashen-vigil.test.cjs:193:1
+✖ testPreserveCommittedDirectionWhenCameraTurnsDuringSwordAttack (13.2251ms)
+  evalmachine.<anonymous>:1
+  enemies=[createEnemy()]; swing(); player.a+=Math.PI; updateSword(1);
+                                                       ^
+  
+  ReferenceError: updateSword is not defined
+      at evalmachine.<anonymous>:1:54
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:196:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at tests\outputs\ashen-vigil.test.cjs:200:1
+✖ testRejectSwordAttackWhenPlayerIsDead (14.0809ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - false
+  
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:204:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\outputs\ashen-vigil.test.cjs:208:1
+✖ testSwingOnlyOnceWhenMouseButtonRemainsHeld (13.0893ms)
+  evalmachine.<anonymous>:1
+  enemies=[createEnemy()]; queueSwing(); mouse=true;
+                           ^
+  
+  ReferenceError: queueSwing is not defined
+      at evalmachine.<anonymous>:1:26
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:211:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at tests\outputs\ashen-vigil.test.cjs:216:1
+✖ testStartBufferedSwordAttackWhenRecoveryEnds (13.0734ms)
+  evalmachine.<anonymous>:1
+  swing(); updateSword(1); cooldown=0.1; queueSwing(); update(0.11);
+           ^
+  
+  ReferenceError: updateSword is not defined
+      at evalmachine.<anonymous>:1:10
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:219:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at tests\outputs\ashen-vigil.test.cjs:224:1
+✖ testDamageLaneTargetsWhenCleaveFinishesWindup (12.7739ms)
+  evalmachine.<anonymous>:1
+  enemies=[createEnemy({y:player.y-4})]; castSkill("cleave"); updateHero(0.1);
+                                         ^
+  
+  ReferenceError: castSkill is not defined
+      at evalmachine.<anonymous>:1:40
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:227:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at tests\outputs\ashen-vigil.test.cjs:235:1
+✖ testMissSideTargetWhenCleaveTravelsAlongFacingLane (13.0311ms)
+  evalmachine.<anonymous>:1
+  enemies=[createEnemy({x:player.x+2,y:player.y-4})]; castSkill("cleave"); updateHero(1);
+                                                      ^
+  
+  ReferenceError: castSkill is not defined
+      at evalmachine.<anonymous>:1:53
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:238:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at tests\outputs\ashen-vigil.test.cjs:242:1
+✖ testKeepCleaveFromHittingThroughWalls (15.0518ms)
+  evalmachine.<anonymous>:1
+  map[19][20]=1; enemies=[createEnemy({y:18})]; castSkill("cleave"); updateHero(1);
+                                                ^
+  
+  ReferenceError: castSkill is not defined
+      at evalmachine.<anonymous>:1:47
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:245:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at tests\outputs\ashen-vigil.test.cjs:249:1
+✖ testDamageAndStunSurroundingEnemiesWhenStormDetonates (16.7888ms)
+  evalmachine.<anonymous>:3
+      castSkill("storm"); updateHero(0.4);
+      ^
+  
+  ReferenceError: castSkill is not defined
+      at evalmachine.<anonymous>:3:5
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:252:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at tests\outputs\ashen-vigil.test.cjs:259:1
+✖ testKeepDistantEnemyUnhurtWhenStormDetonates (14.1339ms)
+  evalmachine.<anonymous>:1
+  enemies=[createEnemy({y:player.y-7})]; castSkill("storm"); updateHero(1);
+                                         ^
+  
+  ReferenceError: castSkill is not defined
+      at evalmachine.<anonymous>:1:40
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:262:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at tests\outputs\ashen-vigil.test.cjs:266:1
+✖ testKeepStormFromHittingThroughWalls (13.7763ms)
+  evalmachine.<anonymous>:1
+  map[19][20]=1; enemies=[createEnemy({y:18.5})]; castSkill("storm"); updateHero(1);
+                                                  ^
+  
+  ReferenceError: castSkill is not defined
+      at evalmachine.<anonymous>:1:49
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:269:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at tests\outputs\ashen-vigil.test.cjs:273:1
+✖ testRejectSkillWhenCooldownHasNotExpired (12.6649ms)
+  evalmachine.<anonymous>:1
+  castSkill("cleave"); updateHero(1);
+  ^
+  
+  ReferenceError: castSkill is not defined
+      at evalmachine.<anonymous>:1:1
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:276:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at tests\outputs\ashen-vigil.test.cjs:281:1
+✖ testRejectSkillWhenBattleIsPaused (14.1925ms)
+  evalmachine.<anonymous>:1
+  castSkill("storm")
+  ^
+  
+  ReferenceError: castSkill is not defined
+      at evalmachine.<anonymous>:1:1
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:285:16)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at tests\outputs\ashen-vigil.test.cjs:288:1
+✖ testDashForwardWhenNoMovementDirectionIsHeld (15.2223ms)
+  evalmachine.<anonymous>:1
+  castSkill("dash"); updateHero(0.25);
+  ^
+  
+  ReferenceError: castSkill is not defined
+      at evalmachine.<anonymous>:1:1
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:291:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at tests\outputs\ashen-vigil.test.cjs:296:1
+✖ testStopDashWhenWallBlocksItsPath (12.9924ms)
+  evalmachine.<anonymous>:1
+  map[19][20]=1; castSkill("dash"); updateHero(0.25);
+                 ^
+  
+  ReferenceError: castSkill is not defined
+      at evalmachine.<anonymous>:1:16
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:299:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at tests\outputs\ashen-vigil.test.cjs:303:1
+✖ testDashSidewaysWhenStrafeInputIsHeld (14.0303ms)
+  evalmachine.<anonymous>:1
+  keys.KeyD=true; castSkill("dash"); updateHero(0.25);
+                  ^
+  
+  ReferenceError: castSkill is not defined
+      at evalmachine.<anonymous>:1:17
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:306:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at tests\outputs\ashen-vigil.test.cjs:311:1
+✖ testPreventContactDamageWhenPlayerIsDashing (13.0462ms)
+  evalmachine.<anonymous>:1
+  enemies=[createEnemy({y:player.y,atk:0})]; castSkill("dash"); updateEnemyAction(enemies[0],0.01);
+                                             ^
+  
+  ReferenceError: castSkill is not defined
+      at evalmachine.<anonymous>:1:44
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:314:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+
+test at tests\outputs\ashen-vigil.test.cjs:318:1
+✖ testClearHeroStateWhenNewRunStarts (13.8142ms)
+  evalmachine.<anonymous>:1
+  castSkill("storm"); updateHero(0.4); init();
+  ^
+  
+  ReferenceError: castSkill is not defined
+      at evalmachine.<anonymous>:1:1
+      at Script.runInContext (node:vm:149:12)
+      at Object.runInContext (node:vm:301:6)
+      at C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\helpers\game-harness.cjs:59:27
+      at TestContext.<anonymous> (C:\Users\23108\Documents\Codex\2026-12-05\x20\tests\outputs\ashen-vigil.test.cjs:321:3)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)

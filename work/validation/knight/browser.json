@@ -1,0 +1,19 @@
+{
+  "browser": "158.0.4370.61",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "results": [
+    "Offline start and Web Audio activation",
+    "Mouse click windup, contact feedback, no hold-to-repeat",
+    "Q delayed lane damage, side miss, ground fissure and cooldown",
+    "R radial damage, stun, knockback, electric ring and recast rejection",
+    "Space plus direction dashes without triggering a sword swing",
+    "Inventory pause freezes cooldown, resume and keyboard sword input work",
+    "Sword kill, gem pickup and equip, upgrade, defeat and clean restart"
+  ],
+  "errors": [],
+  "network": [],
+  "limitation": "Controlled encounters validate real input/render/audio activation; subjective sound and hand feel require user play."
+}

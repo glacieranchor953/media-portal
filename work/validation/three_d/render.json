@@ -1,0 +1,58 @@
+{
+  "viewport": "1440x900",
+  "browser": "158.0.4370.61",
+  "workload": "100 visible/culled animated enemy rigs; renderer fixture, not full gameplay",
+  "baseline": {
+    "fps": 60,
+    "meshes": 187,
+    "drawCalls": 84
+  },
+  "stress": {
+    "fps": 60,
+    "meshes": 1250,
+    "drawCalls": 83,
+    "p95FrameMs": 17
+  },
+  "afterReset": {
+    "meshes": 187
+  },
+  "lights": [
+    {
+      "name": "night-sky",
+      "intensity": 0.62,
+      "enabled": true,
+      "type": 3
+    },
+    {
+      "name": "moon-through-ruins",
+      "intensity": 1.8,
+      "enabled": true,
+      "type": 1
+    },
+    {
+      "name": "warm-firelight",
+      "intensity": 39.12820943922623,
+      "enabled": true,
+      "type": 0
+    },
+    {
+      "name": "warm-firelight",
+      "intensity": 39.44137300182818,
+      "enabled": true,
+      "type": 0
+    },
+    {
+      "name": "warm-firelight",
+      "intensity": 38.42934487378147,
+      "enabled": true,
+      "type": 0
+    },
+    {
+      "name": "warm-firelight",
+      "intensity": 37.022579048805405,
+      "enabled": true,
+      "type": 0
+    }
+  ],
+  "errors": []
+}

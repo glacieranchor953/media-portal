@@ -1,0 +1,1 @@
+PASS: stone relief and surface color have independent strengths.
