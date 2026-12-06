@@ -9,7 +9,8 @@
 - 原因：首次发布仅通过CLI，Vercel账号尚缺GitHub登录连接及官方GitHub App仓库权限，推送代码无法自动更新站点。
 - 修改：补齐两项授权，将现有Vercel项目关联到`glacieranchor953/media-portal`，生产分支设为`main`；其他分支与PR使用Preview，沿用现有正式域名与构建配置。
 - 影响：平台Git连接和部署说明；游戏逻辑、运行依赖及测试用例未修改。
-- 验证：本地构建、42项默认试玩回归及玩法冒烟通过；真实分支推送的验收规则见[TESTING](docs/TESTING.md)。
+- 验证：本地构建、42项默认试玩回归及玩法冒烟通过。提交`f867b06`分别通过临时分支与`main`推送自动生成READY的Preview和Production，正式域名已更新；匿名HTTP及Git文件校验、线上Edge攻击/技能/暂停检查通过，脚本错误0。部署ID和换行规范化说明见[TESTING](docs/TESTING.md)。
+- 清理：验收后已删除本地与GitHub的临时验证分支，返回`main`；本轮没有执行CLI生产发布。
 - 文档：README、SETUP、CONFIGURATION、TESTING和本日志同步说明提交、推送、预览与正式发布流程。
 
 ### DEPLOY-001：Vercel静态部署配置

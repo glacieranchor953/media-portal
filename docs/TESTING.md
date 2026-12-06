@@ -9,9 +9,20 @@
 1. 在临时分支`chore/verify-vercel-preview`提交部署文档并推送，确认自动生成Preview部署且达到READY；部署记录中的Git分支和提交SHA必须与该推送一致。
 2. 检查正式域名仍指向验收前的生产版本，确认预览部署没有替换Production。
 3. 将同一提交快进合入`main`并推送，确认自动生成Production部署且达到READY，正式域名指向对应提交。
-4. 匿名访问正式首页及HTML入口，确认HTTP 200、响应SHA-256与本地构建一致，再验证开始游戏、攻击、技能与暂停。
+4. 匿名访问正式首页及HTML入口，确认HTTP 200、响应SHA-256与该提交的构建源一致，再验证开始游戏、攻击、技能与暂停。
 
-本轮以平台记录的Git触发来源、分支、提交SHA及线上检查作为证据；直接执行CLI生产发布不算自动部署验收。验收完成后删除临时分支。首次CLI发布的历史验证见下节。
+本轮已完成真实推送验收，两个部署均由Git触发（source=git），对应提交`f867b06ba3c5348b188a4b55e4eec32a46a5f259`：
+
+| 环境 | Git分支 | 部署ID | 结果 |
+| --- | --- | --- | --- |
+| Preview | chore/verify-vercel-preview | dpl_Hnd5Yb4haCMcLxAvYbL991nqAQLZ | READY；预览完成时正式域名仍指向原生产版本 |
+| Production | main | dpl_5p4BqmTaHJ1Cq1KNNHDWbagrnRMP | READY；正式域名已指向该部署 |
+
+正式首页及`/ashen-vigil.html`匿名请求均为HTTP 200，响应文件SHA-256均为`2eab8bd4054f9403a40010456d2dea24c14ca8cc426a3d7e4c74ce8e1c187717`，与Git提交的2.5D源文件逐字节相同。Git在提交时规范化了本地文件的一处CRLF，因此该校验以远程构建实际读取的Git文件为准；游戏内容未变化。
+
+1280×720真实无界面Edge通过开始游戏、Web Audio激活、J攻击、Q/R施放与冷却、空格突进和Esc暂停，页面脚本错误0，线上截图已检查。临时验证分支已从本地和GitHub删除，工作分支回到`main`。
+
+直接执行CLI生产发布不算自动部署验收；首次CLI发布的历史验证见下节。后续文档推送会按相同规则继续产生生产部署，具体部署与提交对应关系以Vercel记录为准。
 
 ## Vercel生产部署验证（2026-12-06）
 
