@@ -1,5 +1,18 @@
 # 测试策略与验证记录
 
+## GitHub自动部署验收（2026-12-06）
+
+关联对象为`glacieranchor953/media-portal`与现有Vercel项目`zhang133519-3958/media-portal`。本轮重新运行既有构建、42项默认试玩测试和玩法冒烟，全部通过；游戏测试用例未修改。
+
+自动部署需通过真实Git推送验收：
+
+1. 在临时分支`chore/verify-vercel-preview`提交部署文档并推送，确认自动生成Preview部署且达到READY；部署记录中的Git分支和提交SHA必须与该推送一致。
+2. 检查正式域名仍指向验收前的生产版本，确认预览部署没有替换Production。
+3. 将同一提交快进合入`main`并推送，确认自动生成Production部署且达到READY，正式域名指向对应提交。
+4. 匿名访问正式首页及HTML入口，确认HTTP 200、响应SHA-256与本地构建一致，再验证开始游戏、攻击、技能与暂停。
+
+本轮以平台记录的Git触发来源、分支、提交SHA及线上检查作为证据；直接执行CLI生产发布不算自动部署验收。验收完成后删除临时分支。首次CLI发布的历史验证见下节。
+
 ## Vercel生产部署验证（2026-12-06）
 
 验证地址为[正式站点](https://media-portal-lake.vercel.app)，部署ID为`dpl_7zvZgrCZ6sqm2GgmxTRjxqNgsYzR`。

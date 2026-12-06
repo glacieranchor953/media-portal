@@ -12,7 +12,19 @@
 | outputDirectory | outputs；仅将试玩产物作为静态网站发布 |
 | rewrites | /映射到/ashen-vigil.html，让域名首页直接打开游戏 |
 
-本机`.vercel/`保存Vercel项目与账号范围的关联信息，已加入`.gitignore`。GitHub生产分支使用`main`；关联仓库后由Vercel处理后续部署。开发预览的`PREVIEW_HOST`与`PREVIEW_PORT`仅用于本机，部署无需填写。
+本机`.vercel/`保存Vercel项目与账号范围的关联信息，已加入`.gitignore`。开发预览的`PREVIEW_HOST`与`PREVIEW_PORT`仅用于本机，部署无需填写。
+
+Vercel项目`zhang133519-3958/media-portal`已关联GitHub仓库`glacieranchor953/media-portal`。Git自动部署采用以下规则：
+
+| 设置 | 当前值与行为 |
+| --- | --- |
+| Production Branch | main；该分支推送及合并触发生产部署 |
+| 其他分支与PR | 自动生成Preview部署，供合并前检查 |
+| 正式域名 | media-portal-lake.vercel.app；生产部署成功后自动更新 |
+| Ignore Command | 未设置；不通过额外命令跳过构建 |
+| 构建与产物 | 沿用vercel.json，仓库根目录构建并发布outputs |
+
+GitHub登录连接和官方Vercel GitHub App的仓库权限由平台管理，不在仓库中保存Token。无需添加GitHub Actions工作流或部署密钥；本地修改需提交并推送到GitHub才会触发部署。
 
 ## 当前配置：KNIGHT-001（2026-12-05）
 

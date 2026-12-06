@@ -4,6 +4,14 @@
 
 ## [未发布] — 2026-12-06
 
+### DEPLOY-002：关联GitHub自动部署
+
+- 原因：首次发布仅通过CLI，Vercel账号尚缺GitHub登录连接及官方GitHub App仓库权限，推送代码无法自动更新站点。
+- 修改：补齐两项授权，将现有Vercel项目关联到`glacieranchor953/media-portal`，生产分支设为`main`；其他分支与PR使用Preview，沿用现有正式域名与构建配置。
+- 影响：平台Git连接和部署说明；游戏逻辑、运行依赖及测试用例未修改。
+- 验证：本地构建、42项默认试玩回归及玩法冒烟通过；真实分支推送的验收规则见[TESTING](docs/TESTING.md)。
+- 文档：README、SETUP、CONFIGURATION、TESTING和本日志同步说明提交、推送、预览与正式发布流程。
+
 ### DEPLOY-001：Vercel静态部署配置
 
 - 原因：现有试玩文件名为`ashen-vigil.html`，需要明确发布目录和首页路由，才能通过站点域名直接进入游戏。
@@ -12,7 +20,7 @@
 - 文档：README、CONFIGURATION和SETUP同步记录构建参数、账号授权、GitHub关联和发布步骤。
 - 发布：正式站点为[media-portal-lake.vercel.app](https://media-portal-lake.vercel.app)，Vercel项目`zhang133519-3958/media-portal`，由CLI发布生产版本。
 - 验证：现有构建、42项默认试玩测试与玩法冒烟通过；线上首页及HTML入口匿名访问均为HTTP 200且文件SHA-256与本地一致。真实Edge开始游戏、音频启动、J攻击、Q/R技能与冷却、空格突进、Esc暂停通过，脚本错误0，详见[测试记录](docs/TESTING.md)。
-- 限制：Vercel账号尚未绑定GitHub Login Connection，自动部署未接通；当前更新需主动使用CLI发布，GitHub推送不会自动更新站点。
+- 首次发布时的限制：当时尚未绑定GitHub Login Connection，更新需使用CLI发布；后续关联进展见DEPLOY-002。
 
 ## [未发布] — 2026-12-05
 

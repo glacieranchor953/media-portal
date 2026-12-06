@@ -13,15 +13,19 @@ cd media-portal
 
 ## 部署到Vercel
 
-正式地址：[media-portal-lake.vercel.app](https://media-portal-lake.vercel.app)。Vercel项目为`zhang133519-3958/media-portal`，2026-12-06由CLI发布生产版本，部署ID为`dpl_7zvZgrCZ6sqm2GgmxTRjxqNgsYzR`。首页与`/ashen-vigil.html`均已通过匿名访问及文件校验，线上Edge操作检查通过。
+正式地址：[media-portal-lake.vercel.app](https://media-portal-lake.vercel.app)。现有Vercel项目`zhang133519-3958/media-portal`已关联`glacieranchor953/media-portal`，生产分支为`main`，项目根目录为仓库根目录。首次生产版本于2026-12-06通过CLI发布，之后使用GitHub自动部署。
 
-当前GitHub自动部署尚未关联：执行`vercel git connect`时，平台要求先在Vercel账号的Login Connections中绑定GitHub账号`glacieranchor953`。完成绑定后再次关联仓库；在此之前，更新代码需主动执行`vercel --prod`发布，单独推送GitHub不会更新站点。
+正常更新流程：
 
-在Vercel中导入`glacieranchor953/media-portal`，项目根目录选择仓库根目录，生产分支选择`main`。根目录`vercel.json`已声明静态项目、`node scripts/build.mjs`构建、`outputs`输出目录和首页路由；无需环境变量，也无需安装项目依赖。
+1. 修改`outputs/ashen-vigil-2d.html`后执行`node scripts/build.mjs`，并运行默认回归与玩法冒烟检查。
+2. 将修改提交并推送至开发分支；Vercel自动生成Preview版本，通过该版本检查实际画面与操作。
+3. 将开发分支合入`main`并推送；Vercel自动构建Production版本，成功后更新现有正式网址。本地保存、提交但未推送不会触发部署。
 
-使用官方Vercel CLI时，在项目目录执行`vercel login`完成账号授权，再执行`vercel link`关联项目、`vercel git connect`关联GitHub仓库、`vercel --prod`发布生产版本。本次使用的独立工具版本为68.6.0，不加入项目依赖；本机关联信息保存在忽略提交的`.vercel/`。
+根目录`vercel.json`声明`node scripts/build.mjs`构建、`outputs`输出目录和首页路由；无需环境变量，也无需安装项目依赖。部署与提交对应关系可在Vercel Deployments中检查，验收方法见[TESTING](TESTING.md)。
 
-发布后检查生产域名首页与`/ashen-vigil.html`均能打开当前游戏，再验证开始游戏、攻击和技能。GitHub集成完成后，推送`main`触发生产部署，其他分支用于预览。详细构建参数见[配置说明](CONFIGURATION.md)。
+账号连接包含两个步骤：在现有Vercel账号Authentication中绑定GitHub登录，再安装官方Vercel GitHub App并授权此仓库。两者均已完成；重新设置时仅选择`media-portal`所需的仓库权限。
+
+本机使用独立Vercel CLI 68.6.0，项目关联信息保存在忽略提交的`.vercel/`。恢复本机关联时执行`vercel login`、`vercel link`；恢复Git连接时执行`vercel git connect https://github.com/glacieranchor953/media-portal.git`。正常发布由GitHub推送触发，CLI生产发布保留用于人工恢复。详细参数见[配置说明](CONFIGURATION.md)。
 
 ## 当前运行：KNIGHT-001（2026-12-05）
 
