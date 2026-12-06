@@ -6,6 +6,8 @@
 2026-12-05：当前为 KNIGHT-001 主动近战与英雄技能试玩，在回退后的2.5D版本上改进命中节奏、受击反馈，并加入开局可用的三个骑士技能。
 
 ## 快速开始
+在线试玩：[media-portal-lake.vercel.app](https://media-portal-lake.vercel.app)。2026-12-06已通过Vercel生产部署与线上浏览器验证；当前由CLI发布，GitHub自动部署尚未关联。
+
 用桌面Edge或Chrome打开[试玩入口](outputs/ashen-vigil.html)，无需安装依赖、服务器或联网。已经打开的预览页面需要刷新。
 WASD移动、鼠标或左右方向键转向、点击左键或J出剑、Shift奔跑、E镶嵌、Esc暂停。按住攻击不会自动连砍；收势末尾可提前点击衔接下一剑。
 

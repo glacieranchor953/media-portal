@@ -13,6 +13,10 @@ cd media-portal
 
 ## 部署到Vercel
 
+正式地址：[media-portal-lake.vercel.app](https://media-portal-lake.vercel.app)。Vercel项目为`zhang133519-3958/media-portal`，2026-12-06由CLI发布生产版本，部署ID为`dpl_7zvZgrCZ6sqm2GgmxTRjxqNgsYzR`。首页与`/ashen-vigil.html`均已通过匿名访问及文件校验，线上Edge操作检查通过。
+
+当前GitHub自动部署尚未关联：执行`vercel git connect`时，平台要求先在Vercel账号的Login Connections中绑定GitHub账号`glacieranchor953`。完成绑定后再次关联仓库；在此之前，更新代码需主动执行`vercel --prod`发布，单独推送GitHub不会更新站点。
+
 在Vercel中导入`glacieranchor953/media-portal`，项目根目录选择仓库根目录，生产分支选择`main`。根目录`vercel.json`已声明静态项目、`node scripts/build.mjs`构建、`outputs`输出目录和首页路由；无需环境变量，也无需安装项目依赖。
 
 使用官方Vercel CLI时，在项目目录执行`vercel login`完成账号授权，再执行`vercel link`关联项目、`vercel git connect`关联GitHub仓库、`vercel --prod`发布生产版本。本次使用的独立工具版本为68.6.0，不加入项目依赖；本机关联信息保存在忽略提交的`.vercel/`。

@@ -10,7 +10,9 @@
 - 修改：新增`vercel.json`，复用原生Node构建并发布`outputs`，首页映射到当前试玩，跳过默认构建不需要的依赖安装。
 - 影响：仅部署配置和本机关联信息的忽略规则；游戏逻辑、测试用例和项目依赖保持现状。
 - 文档：README、CONFIGURATION和SETUP同步记录构建参数、账号授权、GitHub关联和发布步骤。
-- 验证：现有构建、42项默认试玩测试与玩法冒烟通过，首页路由指向与2.5D源文件一致的构建产物；线上访问将在授权发布后核验。
+- 发布：正式站点为[media-portal-lake.vercel.app](https://media-portal-lake.vercel.app)，Vercel项目`zhang133519-3958/media-portal`，由CLI发布生产版本。
+- 验证：现有构建、42项默认试玩测试与玩法冒烟通过；线上首页及HTML入口匿名访问均为HTTP 200且文件SHA-256与本地一致。真实Edge开始游戏、音频启动、J攻击、Q/R技能与冷却、空格突进、Esc暂停通过，脚本错误0，详见[测试记录](docs/TESTING.md)。
+- 限制：Vercel账号尚未绑定GitHub Login Connection，自动部署未接通；当前更新需主动使用CLI发布，GitHub推送不会自动更新站点。
 
 ## [未发布] — 2026-12-05
 
